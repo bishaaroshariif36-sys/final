@@ -1,0 +1,31 @@
+@media(max-width:767px) {
+    .service .pert .content .sare header{
+        flex-direction: column;
+        text-align: center;
+
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+}
+
+@media(min-width:768px) and (max-width:1023px) {
+    .service .pert .content .sare header{
+        flex-direction: column;
+        display: grid;
+    }
+
+  
+
+}
+
+@media(min-width:1024px) {
+    .service .pert .content .sare header{
+        flex-direction: row;
+    }
+
+   
+
+}

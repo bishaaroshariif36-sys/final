@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+
+    <title>gelery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 50px;
+            background: rgba(59, 106, 236, 0.7);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            color: #000;
+        }
+
+        .logo i {
+            font-size: 28px;
+            margin-right: 10px;
+        }
+
+        .logo h2 {
+            font-size: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 28px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            border-bottom: 2px solid #fff;
+            padding-bottom: 5px;
+        }
+
+        .pert {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            transition: .3s;
+
+
+        }
+
+        .div {
+            width: 300px;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            text-align: center;
+            padding: 25px;
+            color: #000;
+
+        }
+
+        .div img {
+
+            width: 120px;
+            height: 120px;
+            border-radius: 20%;
+            border: 4px solid rgb(215, 215, 214);
+            object-fit: cover;
+        }
+
+        .pert :hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: rgba(59, 106, 236, 0.7);
+            text-align: center;
+            color: black;
+            margin-top: 50px;
+
+        }
+    </style>
+</head>
+
+<body style="background: beige">
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-camera"></i>
+                <h2>Qarnen</h2>
+            </div>
+            <ul>
+                <li><a href="./index.html">home</a></li>
+                <li><a href="./partfolia.html">Portfolio</a></li>
+                <li><a href="./aboute.html">aboute</a></li>
+                <li><a href="./faq.html">training</a></li>
+                <li><a href="./contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header><br><br><br>
+    <div class="pert">
+        <p><b>waxyalha aan qabano kuwa ugu wawen <mark>welcome Qarnen photography studio</mark></b></p>
+        <div class="div">
+            <h2>birthday pictures</h2>
+            <img src="./image/birth.webp" alt="">
+            <p>kalay aan ku qurxine malinta dhalashada caruurtada ama adiguba <b>kaly quruxso malin kugu qaliya oo ah
+                    malinta ifka timid</b></p>
+
+        </div>
+        <div class="div">
+            <h2>wedding pictures</h2>
+            <img src="./image/couples.avif" alt="">
+            <p>madonesa ina ka qadno tayo leh malintada aroskada, <b>si carurtada mustaqbalka uadawadan sawirada
+                    aroskina </b> </p>
+
+        </div>
+        <div class="div">
+            <h2>graduation pictures</h2>
+            <img src="./image/graduation.avif" alt="">
+            <p>waxa idin hena sawiro tayo sare leh qurux badan ,<b>klay rebo xasusta graduation kaga </b></p>
+
+        </div>
+        <div class="div">
+            <h2>other pictures</h2>
+            <img src="./image/other.webp" alt="">
+            <p>madonesa inaa rebato sawiro xasus ku eh tayo sare leh <b>nagu kaly xaruntena qarnen</b></p>
+
+        </div>
+
+    </div>
+    <footer>
+        <h2>
+            <p>&copy;Qarnen photography 2026</p>
+        </h2>
+    </footer>
+
+</body>
+
+</html>

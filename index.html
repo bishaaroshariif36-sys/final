@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+
+
+        header {
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 50px;
+            background: rgba(0, 0, 0, .7);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            color: #fff;
+        }
+
+        .logo i {
+            font-size: 28px;
+            margin-right: 10px;
+        }
+
+        .logo h2 {
+            font-size: 30px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 28px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            border-bottom: 2px solid #fff;
+            padding-bottom: 5px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: #000;
+            background: #fff;
+            padding: 18px 45px;
+            font-size: 20px;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #9bcdea;
+        }
+
+        .bg-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .content {
+            position: relative;
+            color: white;
+            text-align: center;
+            top: 40%;
+        }
+
+        .sechose {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        footer {
+            color: white;
+            text-align: center;
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            width: 12%;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-camera"></i>
+                <h2>Qarnen</h2>
+            </div>
+            <ul>
+                <li><a href="./index.html">home</a></li>
+                <li><a href="./partfolia.html">Portfolio</a></li>
+                <li><a href="./aboute.html">aboute</a></li>
+                <li><a href="./faq.html">training</a></li>
+                <li><a href="./contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="sechose">
+
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="./video/vedio.mp4" type="video/mp4">
+        </video>
+        <div class="content">
+            <h2>QARNEN PHOTOGRAPHY</h2>
+            <p>capture every moment , create momories that last forever , book your photoshoot today</p><br><br>
+            <a href="contact.html" class="btn">BOOKING KNOW</a>
+        </div>
+        <footer>
+
+            <p>&copy;Qarnen photography 2026</p>
+
+        </footer>
+    </section>
+
+</body>
+
+</html>
